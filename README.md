@@ -1,5 +1,23 @@
 # ThinkBook LM
 
+> *UCS503 Software Engineering Course Project*
+> "A Fully Local AI-Powered Research and Learning Assistant"
+
+![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-000000) ![Qwen3](https://img.shields.io/badge/Qwen3-1.7B-615CED)
+
+### Team Members & Authors
+
+| Roll Number | Name |
+|---|---|
+| 1024170350 | *Kumari Manya* | 
+| 1024170361 | *Aditya Mehta* | 
+| 1024170362 | *Dhairya Gupta* | 
+
+*Submitted to:* Mr. Hardik Gujral
+*Institution:* Thapar Institute of Engineering and Technology, Patiala
+
+---
+
 A fully local, AI-powered research and learning assistant inspired by Google's NotebookLM. Users organize documents into notebooks, retrieve information using semantic search and local embeddings, and interact through a grounded RAG workspace.
 
 Everything runs locally: no cloud LLM or paid embedding APIs required.
