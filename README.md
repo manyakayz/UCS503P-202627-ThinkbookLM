@@ -13,7 +13,7 @@
 | 1024170361 | *Aditya Mehta* | 
 | 1024170362 | *Dhairya Gupta* | 
 
-*Submitted to:* Mr. Hardik Gujral
+*Submitted to:* Mr. Hardik Gujral  
 *Institution:* Thapar Institute of Engineering and Technology, Patiala
 
 ---
